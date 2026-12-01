@@ -3,3 +3,5 @@
 
 .metric-card{min-width:0}
 @media (min-width:1051px) and (max-width:1500px){.metrics-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+.language-switch{display:inline-flex;align-items:center;gap:.2rem;padding:.22rem;border:1px solid rgba(255,255,255,.16);border-radius:999px;background:rgba(255,255,255,.04);white-space:nowrap}.language-switch a{min-width:2.1rem;padding:.35rem .55rem;border-radius:999px;text-align:center;font-size:.78rem;font-weight:800;letter-spacing:.06em;color:var(--muted);text-decoration:none}.language-switch a:hover,.language-switch a:focus-visible{color:var(--text);background:rgba(255,255,255,.08)}.language-switch a[aria-current="page"]{color:#071019;background:var(--cyan)}
+@media(max-width:900px){.topbar .language-switch{order:3;margin-left:auto}}
