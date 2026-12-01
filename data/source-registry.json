@@ -1,0 +1,21 @@
+{
+  "updated": "2026-12-01",
+  "policy": "Primary official sources are used for published figures. International and secondary sources are used only for comparison and context.",
+  "sources": [
+    {"name":"Dirección General de Crédito Público","url":"https://www.creditopublico.gob.do/inicio/estadisticas","role":"primary","topics":["public debt","debt service","risk"],"frequency":"monthly and quarterly","inUse":true},
+    {"name":"Banco Central de la República Dominicana","url":"https://www.bancentral.gov.do/","role":"primary","topics":["economic activity","inflation","employment","external sector","monetary sector"],"frequency":"monthly and quarterly","inUse":true},
+    {"name":"Ministerio de Hacienda y Economía","url":"https://www.hacienda.gob.do/estadisticas-fiscales/","role":"primary","topics":["fiscal statistics","revenue","consolidated government"],"frequency":"monthly and quarterly","inUse":true},
+    {"name":"Dirección General de Presupuesto","url":"https://www.digepres.gob.do/","role":"primary","topics":["budget","execution","institutional spending"],"frequency":"weekly and monthly","inUse":true},
+    {"name":"Portal de Transparencia Fiscal","url":"https://www.transparenciafiscal.gob.do/","role":"primary","topics":["revenue","spending","financing"],"frequency":"monthly","inUse":true},
+    {"name":"Dirección General de Impuestos Internos","url":"https://dgii.gov.do/","role":"primary","topics":["tax collection"],"frequency":"monthly","inUse":true},
+    {"name":"Superintendencia de Bancos","url":"https://sb.gob.do/","role":"primary","topics":["banking system","capital adequacy","profitability"],"frequency":"monthly","inUse":true},
+    {"name":"Oficina Nacional de Estadística","url":"https://www.one.gob.do/datos-y-estadisticas/","role":"primary","topics":["population","census","social statistics","construction costs"],"frequency":"varies by series","inUse":true},
+    {"name":"Tesorería de la Seguridad Social","url":"https://tss.gob.do/estadisticas/","role":"primary","topics":["formal contributors","payroll","social security collections"],"frequency":"monthly","inUse":false},
+    {"name":"Dirección General de Contrataciones Públicas","url":"https://datosabiertos.dgcp.gob.do/","role":"primary","topics":["procurement processes","contracts","suppliers","OCDS"],"frequency":"continuous","inUse":false},
+    {"name":"Ministerio de Industria, Comercio y Mipymes","url":"https://www.micm.gob.do/transparencia/datos-abierto","role":"primary","topics":["fuel prices","fuel stations","market prices"],"frequency":"weekly and monthly","inUse":true},
+    {"name":"Superintendencia del Mercado de Valores","url":"https://simv.gob.do/estadisticas-reportes-y-estudios/","role":"primary","topics":["securities","issuances","market statistics"],"frequency":"monthly","inUse":false},
+    {"name":"United Nations World Population Prospects","url":"https://population.un.org/wpp/","role":"international","topics":["population projections"],"frequency":"periodic","inUse":true},
+    {"name":"International Monetary Fund","url":"https://www.imf.org/en/Countries/DOM","role":"international","topics":["macroeconomic outlook","Article IV","debt sustainability"],"frequency":"periodic","inUse":false},
+    {"name":"World Bank","url":"https://data.worldbank.org/country/dominican-republic","role":"international","topics":["long-term comparable indicators"],"frequency":"annual","inUse":false}
+  ]
+}
